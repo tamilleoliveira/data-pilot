@@ -4,6 +4,8 @@
 
 ## 📌 Sobre o projeto
 
+Este projeto foi desenvolvido como parte do desafio prático da formação Santander - Dados com Python e IA, oferecida pela DIO em parceria com o Santander.
+
 O Data Pilot é uma aplicação desenvolvida em Python que combina análise de dados, visualização de indicadores e Inteligência Artificial para facilitar a interpretação de informações comerciais.
 
 O projeto permite acompanhar indicadores de vendas por meio de um dashboard interativo e realizar perguntas em linguagem natural através de um chat integrado à IA.
