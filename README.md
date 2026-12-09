@@ -66,7 +66,7 @@ data-pilot/
 ### 1. Clone o repositório
 
 ```bash
-git clone URL_DO_SEU_REPOSITORIO
+https://github.com/tamilleoliveira/data-pilot.git
 ```
 
 ### 2. Entre na pasta
